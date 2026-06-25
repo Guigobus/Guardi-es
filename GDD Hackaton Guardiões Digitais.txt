@@ -1,0 +1,48 @@
+1. Visão Geral
+Nome do projeto: [Guardiões Digitais]
+
+Integrantes: Murillo, Guilherme Mota
+
+Objetivo: Criar uma experiência interativa que eduque e cative o usuário ao mesmo tempo
+
+Público-alvo: Todas as idades, foco especial em pré adolescentes que estão começando a usar internet.
+
+Plataforma: Web (desktop e mobile).
+
+Tema central: Segurança digital
+
+2. Funcionalidades Interativas
+
+Navegação dinâmica: textos animados
+
+Conteúdo interativo: botões que exibem dicas, mini games sobre segurança digital.
+
+3. Design Visual 
+
+Estilo gráfico: Moderno
+
+Paleta de cores: Azul, azul escuro, branco e cinza
+
+4. Interface (UI/UX)
+Layout responsivo: adaptável a desktop 
+
+HUD / elementos fixos: botões interativos, mini jogos, textos animados
+
+Fluxo do usuário: mapa de navegação mostrando como o usuário avança.
+
+5. Aspectos Técnicos
+
+Tecnologias: HTML5, CSS3, JavaScript 
+
+6. Cronograma
+
+Fase 1: Ideação e protótipo.
+
+Fase 2: Desenvolvimento do esqueleto (html)
+
+Fase 3: Desenvolvimento do design (css)
+
+Fase 4: Desenvolvimento das interações (js)
+
+Fase 5: Ajustes finais e demonstração
+

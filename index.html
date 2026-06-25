@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança Digital - Guardiões Digitais</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <header>
+        <h1>GUARDIÕES DIGITAIS</h1>
+        <p>Aprenda segurança na internet de forma divertida e ajuda a proteger a rede!</p>
+    </header>
+
+    <main>
+        <section class="introducao-section">
+            <div class="intro-texto">
+                <h2>O que é Segurança Digital?</h2>
+                <p>A segurança digital é o conjunto de práticas e cuidados que ajudam a proteger informações, dispositivos e usuários no ambiente online. Em um mundo cada vez mais conectado, proteger dados pessoais tornou-se essencial para evitar golpes, invasões, roubo de identidade e vazamento de informações.</p>
+                <p>Entre as principais medidas de segurança digital estão o uso de senhas fortes, a autenticação em dois fatores, a atualização constante de aplicativos e sistemas, além da atenção ao clicar em links ou baixar arquivos de origem desconhecida.</p>
+            </div>
+
+            <div class="mascote-section">
+                <div class="felquinha-box">
+                    <div class="felquinha-css">
+                        <div class="olhos">
+                            <div class="olho"></div>
+                            <div class="olho"></div>
+                        </div>
+                        <div class="sorriso"></div>
+                    </div>
+                    <div class="balao-fala">
+                        <p id="texto-felquinha">💡 Olá, herói da internet! Vamos clicar nos cards abaixo para expandir nosso conhecimento!</p>
+                    </div>
+                </div>
+                <button class="btn" onclick="mudarFrase()">Próxima Dica da Felquinha</button>
+            </div>
+        </section>
+
+        <section class="cards-container">
+            <div class="card fake" onclick="felquinhaFala('fake')">
+                <h2>🌐 Fake News</h2>
+                <p>As fake news são um fenômeno que atravessa séculos, mas ganharam força com a internet e as redes sociais, tornando-se uma ameaça global à confiança social, à saúde pública e à democracia. Curiosamente, elas se espalham mais rápido do que notícias verdadeiras porque apelam às emoções — medo, indignação ou empatia — e muitas vezes são criadas com objetivos políticos ou econômicos.</p>
+                <div class="curiosidades-card">
+                    <h4>💡 Fatos &amp; Curiosidades:</h4>
+                    <ul>
+                        <li><strong>Antigas como a história:</strong> Já existiam muito antes da internet; no século XIX já circulavam boatos em jornais impressos ("false news").</li>
+                        <li><strong>Mais rápidas que a verdade:</strong> Estudos provam que têm maior alcance e são compartilhadas com mais intensidade do que informações reais.</li>
+                        <li><strong>Enganam qualquer um:</strong> Não afetam apenas pessoas com pouca escolaridade; o contexto emocional e político cega até os mais instruídos.</li>
+                        <li><strong>Tecnologia avançada:</strong> Com o avanço da Inteligência Artificial e <em>deepfakes</em>, vídeos e imagens falsas tornaram-se extremamente realistas.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card bullying" onclick="felquinhaFala('bullying')">
+                <h2>🛡️ Cyberbullying</h2>
+                <p>Cyberbullying é a prática de intimidação, humilhação, perseguição ou constrangimento realizada por meio de plataformas digitais, como redes sociais, apps de mensagens e jogos online.</p>
+                <p>Diferentemente do bullying tradicional, pode ocorrer a qualquer hora e alcançar milhares de pessoas rapidamente. O impacto emocional é profundo, afetando a saúde mental e a autoestima da vítima.</p>
+                <div class="curiosidades-card">
+                    <h4>💡 Sabia que?</h4>
+                    <ul>
+                        <li>O termo popularizou-se no início dos anos 2000.</li>
+                        <li>Curtir ou compartilhar conteúdos ofensivos também propaga o problema.</li>
+                        <li>Muitas vítimas não denunciam os casos por medo ou vergonha.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card lei" onclick="felquinhaFala('lei')">
+                <h2>⚖️ Lei Felca</h2>
+                <p>Nome popular dado ao Projeto de Lei focado em fortalecer a proteção de crianças e adolescentes no ambiente digital brasileiro, combatendo conteúdos inadequados e a exploração infantil de menores nas redes.</p>
+                <p>O debate promovido pelo influenciador destaca a urgência de maior responsabilidade das plataformas, criadores e a necessidade de supervisão responsável.</p>
+                <div class="curiosidades-card">
+                    <h4>💡 Sabia que?</h4>
+                    <ul>
+                        <li>A proposta ganhou ampla força após denúncias públicas feitas pelo influenciador Felca sobre abusos em transmissões ao vivo.</li>
+                        <li>O debate incentiva pais e escolas a adotarem medidas preventivas urgentes.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="jogos-section">
+            <h2>🕹️ Arena de Testes da Felquinha</h2>
+            <p>Mostra os teus conhecimentos práticos para ganhar pontos!</p>
+
+            <div class="jogo-box">
+                <h3>Desafio 1: Fato ou Fake?</h3>
+                <p class="pergunta-texto" id="pergunta-quiz">"Ganhe 500 moedas de jogos clicando neste link agora!"</p>
+                <div class="botoes-quiz">
+                    <button class="btn btn-fato" onclick="responderQuiz(false)">Fato</button>
+                    <button class="btn btn-fake" onclick="responderQuiz(true)">Fake</button>
+                </div>
+                <p id="resultado-quiz" class="resultado-texto"></p>
+            </div>
+
+            <div class="jogo-box">
+                <h3>Desafio 2: Escudo de Senhas</h3>
+                <p style="margin-bottom: 10px;">Cria uma senha forte para proteger a Felquinha dos hackers:</p>
+                <input type="password" id="senha" class="password-input" placeholder="Digita uma senha..." oninput="testarSenha()">
+                <div class="forca-bar">
+                    <div id="barra" class="forca-progresso"></div>
+                </div>
+                <p id="status-senha" class="status-texto">Força da Senha: Muito Fraca 🔴</p>
+            </div>
+        </section>
+
+        <section class="info-adicional-section">
+            <div class="curiosidades-gerais">
+                <h3>🧐 Painel de Curiosidades e Impactos Digitais</h3>
+                <div class="grid-curiosidades">
+                    <div class="item-curiosidade">
+                        <strong>Origem das Senhas:</strong> A primeira senha de computador foi criada na década de 1960, no sistema CTSS do MIT. E hoje, "123456" ainda é a mais usada!
+                    </div>
+                    <div class="item-curiosidade">
+                        <strong>Casos Reais Recentes:</strong> Boatos falsos recentes ganharam força massiva, como a falsa taxação do Pix e teorias médicas falsas como a "Ozempic face".
+                    </div>
+                    <div class="item-curiosidade">
+                        <strong>Consequências Graves:</strong> A desinformação gera impactos reais: afeta a saúde pública (com boatos anti-vacina) e já motivou casos de violência física no mundo real.
+                    </div>
+                    <div class="item-curiosidade">
+                        <strong>Como Combater?</strong> O escudo contra isso envolve educação midiática, o suporte de agências de checagem (como Lupa e Aos Fatos) e a nossa responsabilidade de não espalhar boatos.
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divisor">
+
+            <div class="conclusao-box">
+                <h3>📝 Conclusão</h3>
+                <p>A tecnologia oferece inúmeras oportunidades de aprendizado, comunicação e entretenimento, mas também exige muita responsabilidade. Conhecer conceitos cruciais como <strong>segurança digital</strong>, entender como operam as <strong>fake news</strong>, combater o <strong>cyberbullying</strong> e acompanhar iniciativas de proteção (como a <strong>Lei Felca</strong>) nos ajuda a construir uma internet mais segura, ética e respeitosa para todos os utilizadores.</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+      
+        const dicasGerais = [
+            "💡 Usa autenticação em dois passos em todas as tuas contas!",
+            "💡 Perfis fakes costumam ter fotos genéricas e poucos seguidores reais.",
+            "💡 A internet não esquece. Pensa duas vezes antes de publicar algo agressivo.",
+            "💡 Capturas de ecrã e links guardados servem como provas legais contra o Cyberbullying."
+        ];
+
+        function mudarFrase() {
+            const random = Math.floor(Math.random() * dicasGerais.length);
+            document.getElementById('texto-felquinha').innerText = dicasGerais[random];
+        }
+
+        function felquinhaFala(tema) {
+            const balao = document.getElementById('texto-felquinha');
+            if(tema === 'fake') {
+                balao.innerText = "🕵️‍♂️ A investigar Fake News! Lembra-te: imagens e vídeos também podem ser manipulados por Inteligência Artificial. Fica atento!";
+            } else if(tema === 'bullying') {
+                balao.innerText = "🤝 A internet precisa de mais empatia. Se encontrares ódio online, bloqueia e usa as ferramentas de denúncia da própria plataforma.";
+            } else if(tema === 'lei') {
+                balao.innerText = "⚖️ A Lei Felca veio lembrar que a internet não é uma terra sem leis. Os direitos humanos também contam através dos ecrãs!";
+            }
+        }
+
+       
+        function responderQuiz(isFake) {
+            const resultado = document.getElementById('resultado-quiz');
+            if(isFake) {
+                resultado.innerText = "✅ Parabéns! Links com promessas exageradas e erros de digitação são quase sempre golpes (Phishing).";
+                resultado.style.color = "#2ec4b6";
+            } else {
+                resultado.innerText = "❌ Cuidado! Esse comportamento de urgência e links suspeitos é uma tática clássica de cibercriminosos.";
+                resultado.style.color = "#ff4d4d";
+            }
+        }
+
+        
+        function testarSenha() {
+            const senha = document.getElementById('senha').value;
+            const barra = document.getElementById('barra');
+            const status = document.getElementById('status-senha');
+            const balao = document.getElementById('texto-felquinha');
+            
+            let forca = 0;
+            if (senha.length > 6) forca++;
+            if (senha.match(/[a-z]/) && senha.match(/[A-Z]/)) forca++;
+            if (senha.match(/\d/)) forca++;
+            if (senha.match(/[^a-zA-Z\d]/)) forca++;
+
+            if (senha.length === 0) {
+                barra.style.width = "0%";
+                status.innerText = "Força da Senha: Muito Fraca 🔴";
+            } else if (forca <= 1) {
+                barra.style.width = "25%";
+                barra.style.backgroundColor = "#ff4d4d";
+                status.innerText = "Força da Senha: Fraca 🔴";
+                balao.innerText = "🙀 Essa senha é muito fácil! Um hacker conseguiria quebrá-la em segundos!";
+            } else if (forca === 2 || forca === 3) {
+                barra.style.width = "60%";
+                barra.style.backgroundColor = "#ffb703";
+                status.innerText = "Força da Senha: Média 🟡";
+                balao.innerText = "😺 Está a melhorar! Adiciona um símbolo como @, ! ou # para reforçar.";
+            } else if (forca === 4) {
+                barra.style.width = "100%";
+                barra.style.backgroundColor = "#2ec4b6";
+                status.innerText = "Força da Senha: Impenetrável! 🟢";
+                balao.innerText = "😻 Incrível! Com essa senha os teus dados estão totalmente blindados!";
+            }
+        }
+    </script>
+    <script src="index.js"></script>
+</body>
+</html>
